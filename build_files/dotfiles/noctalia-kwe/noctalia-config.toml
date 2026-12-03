@@ -33,7 +33,7 @@ pinned = [
     "dev.noctalia.luciole",
     "kitty",
     "com.bambulab.BambuStudio",
-    "org.mozilla.firefox",
+    "firefox",
     "discord",
     "steam",
     "dev.kineticwe.Settings"
