@@ -1,2 +1,3 @@
-# Fedora
-Dotfiles de mi Fedora
+# Arch
+
+Dotfiles de mi Arch
