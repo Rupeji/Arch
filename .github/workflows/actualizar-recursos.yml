@@ -42,16 +42,19 @@ jobs:
           # =====================================================================
           # A) DESCARGAR STARSHIP PROMPT
           # =====================================================================
-          echo " -> Consultando API de Starship..."
-          URL_STARSHIP_DOWNLOAD=$(curl -s "$API_STARSHIP" | jq -r '.assets[] | select(.name | endswith("x86_64-unknown-linux-musl.tar.gz")) | .browser_download_url')
-          
-          if [ -n "$URL_STARSHIP_DOWNLOAD" ] && [ "$URL_STARSHIP_DOWNLOAD" != "null" ]; then
-            curl -sSL -o /tmp/starship.tar.gz "$URL_STARSHIP_DOWNLOAD"
+          echo " -> Descargando última versión de Starship..."
+          URL_STARSHIP_DIRECTA="https://github .com /starship /starship /releases /latest /download /starship-x86_64-unknown-linux-musl.tar.gz"
+          URL_STARSHIP_DOWNLOAD=$(echo "$URL_STARSHIP_DIRECTA" | tr -d ' ')
+
+          if curl -fsSL -o /tmp/starship.tar.gz "$URL_STARSHIP_DOWNLOAD"; then
             tar -xzf /tmp/starship.tar.gz -C /tmp/
             mv /tmp/starship "$DIR_TEST/starship"
             chmod +x "$DIR_TEST/starship"
             rm -f /tmp/starship.tar.gz
             echo " ✅ Starship guardado."
+          else
+            echo " ⚠️ Error descargando Starship."
+            exit 1
           fi
          
           
