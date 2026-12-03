@@ -1,5 +1,5 @@
 format = """
-[  ${env_var.STARSHIP_USER_CAP}@Fedora](bg:#d3daf2 fg:#090c0c bold)\
+[  ${env_var.STARSHIP_USER_CAP}@Arch](bg:#d3daf2 fg:#090c0c bold)\
 [](bg:#497de3 fg:#d3daf2)\
 $directory\
 [](fg:#497de3 bg:#394260)\
@@ -18,27 +18,6 @@ $time\
 $cmd_duration\
 [ ](fg:#090c0c)\
 \n$character"""
-
-#format = """
-#[  Inhumano@Fedora](bg:#d3daf2 fg:#090c0c bold)\
-#[](bg:#497de3 fg:#d3daf2)\
-#$directory\
-#[](fg:#497de3 bg:#394260)\
-#$git_branch\
-#$git_status\
-#[](fg:#394260 bg:#212736)\
-#$nodejs\
-#$rust\
-#$golang\
-#$php\
-#$python\
-#$c\
-#[](fg:#212736 bg:#1d2230)\
-#$time\
-#[](fg:#1d2230 bg:#090c0c)\
-#$cmd_duration\
-#[ ](fg:#090c0c)\
-#\n$character"""
 
 [directory]
 style = "fg:#e3e5e5 bg:#497de3 bold"
