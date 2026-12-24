@@ -248,7 +248,7 @@ tiles={"layoutDirection":"floating","tiles":[]}
 
 [Windows]
 DefaultDecorationPolicy=0
-DefaultInactiveOpacity=90
+DefaultInactiveOpacity=93
 DelayFocusInterval=100
 FocusPolicy=FocusFollowsMouse
 InvertScrollDesktopSwitch=true
